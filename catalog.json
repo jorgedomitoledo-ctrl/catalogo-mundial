@@ -1,19 +1,20 @@
-{
-  "updated": "2026-06-04T00:00:00.000Z",
-  "products": [
-    {"name":"México Local 26/27","category":"Selecciones","image":""},
-    {"name":"Argentina Local 26/27","category":"Selecciones","image":""},
-    {"name":"Brasil Local 26/27","category":"Selecciones","image":""},
-    {"name":"Francia Local 26/27","category":"Selecciones","image":""},
-    {"name":"Real Madrid Local 25/26","category":"LaLiga","image":""},
-    {"name":"Barcelona Local 25/26","category":"LaLiga","image":""},
-    {"name":"Liverpool Local 26/27","category":"Premier League","image":""},
-    {"name":"Manchester United Local 26/27","category":"Premier League","image":""},
-    {"name":"AC Milan Visitante 26/27","category":"Serie A","image":""},
-    {"name":"Napoli Local 25/26","category":"Serie A","image":""},
-    {"name":"Bayern Munich Local 25/26","category":"Bundesliga","image":""},
-    {"name":"Liga MX - México Colección","category":"Liga MX","image":""},
-    {"name":"Sudadera deportiva","category":"Sudaderas","image":""},
-    {"name":"Rompevientos México","category":"Rompevientos","image":""}
-  ]
-}
+[
+  {
+    "id": 1,
+    "nombre": "México Local 2026",
+    "categoria": "Selecciones",
+    "imagen": "https://via.placeholder.com/500x500?text=Mexico+2026"
+  },
+  {
+    "id": 2,
+    "nombre": "América Local 2026",
+    "categoria": "Liga MX",
+    "imagen": "https://via.placeholder.com/500x500?text=America+2026"
+  },
+  {
+    "id": 3,
+    "nombre": "Real Madrid Local 2026",
+    "categoria": "LaLiga",
+    "imagen": "https://via.placeholder.com/500x500?text=Real+Madrid"
+  }
+]

@@ -1,0 +1,27 @@
+name: Actualizar catalogo Yupoo
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */12 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Instalar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Ejecutar raspador
+        run: node raspador.mjs
+      - name: Guardar cambios
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: Actualizar catalogo desde Yupoo
+          file_pattern: catalogo.json catálogo.json

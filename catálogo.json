@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nombre": "América Local 25/26",
+    "categoria": "Liga MX",
+    "imagen": "https://photo.yupoo.com/tcc918-q/1276ed67/small.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Chivas Local 25/26",
+    "categoria": "Liga MX",
+    "imagen": "https://photo.yupoo.com/tcc918-q/69c73225/small.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Cruz Azul Local 25/26",
+    "categoria": "Liga MX",
+    "imagen": "https://photo.yupoo.com/tcc918-q/817956be/small.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "México Copa Oro 25/26",
+    "categoria": "Selecciones",
+    "imagen": "https://photo.yupoo.com/tcc918-q/4957473f/small.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Chivas Visitante 25/26",
+    "categoria": "Liga MX",
+    "imagen": "https://photo.yupoo.com/tcc918-q/4846d1d1/small.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Pumas Visitante 25/26",
+    "categoria": "Liga MX",
+    "imagen": "https://photo.yupoo.com/tcc918-q/cdb85b7f/small.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "Monterrey Local 25/26",
+    "categoria": "Liga MX",
+    "imagen": "https://photo.yupoo.com/tcc918-q/94529d90/small.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "Monterrey Visitante 25/26",
+    "categoria": "Liga MX",
+    "imagen": "https://photo.yupoo.com/tcc918-q/d9670d2a/small.jpg"
+  },
+  {
+    "id": 9,
+    "nombre": "México Copa Oro Verde 25/26",
+    "categoria": "Selecciones",
+    "imagen": "https://photo.yupoo.com/tcc918-q/52465cfd/small.jpg"
+  },
+  {
+    "id": 10,
+    "nombre": "Tigres Local 25/26",
+    "categoria": "Liga MX",
+    "imagen": "https://photo.yupoo.com/tcc918-q/f026a2ab/small.jpg"
+  }
+]
